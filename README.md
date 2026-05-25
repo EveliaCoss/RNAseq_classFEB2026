@@ -128,6 +128,7 @@ Ejemplo de entregable: [Reporte](https://eveliacoss.github.io/RNAseq_classFEB202
 
 ## Pipeline ⚡
 
+- Bioproject: PRJNA1198873 (*Homo sapiens*), PRJNA1005192 (*Mus musculus*), PRJNA1071175 (*Mus musculus*), PRJNA1259260 (*Mus musculus*)
 
 ## Clase de retroalimentación (X 2026)
 
