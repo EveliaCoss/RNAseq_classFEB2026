@@ -126,7 +126,7 @@ Ejemplo de entregable: [Reporte](https://eveliacoss.github.io/RNAseq_classFEB202
 - Nodo de prueba (qlogin)
 - Sistema sge o sh.
 
-## Pipeline ⚡
+## Proyectos de este semestre ⚡
 
 - Bioproject: PRJNA1198873 (*Homo sapiens*), PRJNA1005192 (*Mus musculus*), PRJNA1071175 (*Mus musculus*), PRJNA1259260 (*Mus musculus*)
 
