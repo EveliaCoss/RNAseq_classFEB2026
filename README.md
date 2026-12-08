@@ -1,5 +1,7 @@
 # Análisis de datos de RNA-Seq 👾
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24961225.svg)](https://doi.org/10.5281/zenodo.24961225)
+
 Instructora: Dra. Evelia Coss, Posdoc de la Dra. Alejandra Medina, LIIGH-UNAM
 
 Clases para los alumnos de Ciencias Genomicas de 4to semestre de la ENES, Juriquilla (14, 16, 21, 23, 28 y 30 abril 2026). Formando parte de la clase de Bioinformática y Estadística 2. 
